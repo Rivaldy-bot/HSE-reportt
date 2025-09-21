@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HSE Report — Rivaldy Saputra Mahabu</title>
+  <meta name="description" content="Simple HSE Report app - Accident / Near Miss / Incident" />
+  <style>
+    :root{
+      --bg1:#f8fafc; --card:#ffffff; --muted:#68707a; --accent1:#06b6d4; --accent2:#0ea5a4;
+      --danger:#ef4444; --glass: rgba(255,255,255,0.6);
+    }
+    *{box-sizing:border-box; font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;}
+    body{margin:0; background:linear-gradient(180deg,var(--bg1),#ffffff); color:#0f172a; padding:28px;}
+    .container{max-width:1100px; margin:0 auto; position:relative;}
+    header{display:flex; justify-content:space-between; align-items:center; gap:16px; margin-bottom:18px}
+    h1{margin:0; font-size:22px; letter-spacing:-0.2px}
+    p.lead{margin:0; color:var(--muted); font-size:13px}
+    .grid{display:grid; gap:16px}
+    .cols-3{grid-template-columns: 1fr 360px;}
+    .card{background:var(--card); border-radius:14px; padding:16px; box-shadow: 0 6px 18px rgba(12,18,26,0.06);}
+    label{display:block; font-size:13px; color:var(--muted); margin-bottom:6px}
+    input[type="text"], input[type="date"], select, textarea, input[type="number"]{
+      width:100%; padding:10px 12px; border-radius:10px; border:1px solid #e6e9ee; background:transparent; font-size:14px;
+    }
+    textarea{resize:vertical;}
+    .row{display:flex; gap:10px}
+    .row .col{flex:1}
+    .btn{display:inline-flex; gap:8px; align-items:center; padding:8px 12px; border-radius:10px; border:0; cursor:pointer; font-weight:600}
+    .btn-primary{background:linear-gradient(90deg,var(--accent2),var(--accent1)); color:white}
+    .btn-outline{background:transparent; border:1px solid #e6e9ee; color:var(--muted)}
+    .btn-danger{background:var(--danger); color:white}
+    .small{font-size:13px}
+    .filters{display:flex; gap:8px; align-items:center}
+    .list{margin-top:12px; display:grid; gap:10px}
+    .item{padding:12px; border-radius:12px; background:#fcfcff; border:1px solid #f1f5f9}
+    .tag{padding:6px 8px; border-radius:999px; font-size:12px; color:white; display:inline-block}
+    .tag.Accident{background:#ef4444}
+    .tag.Near\ Miss{background:#f97316}
+    .tag.Incident{background:#2563eb}
+    .meta{font-size:13px; color:var(--muted); margin-top:6px}
+    footer{margin-top:22px; text-align:center; color:#94a3b8; font-size:12px}
+    .watermark{position:fixed; inset:0; pointer-events:none; display:flex; align-items:center; justify-content:center; z-index:0}
+    .watermark span{font-size:110px; transform:rotate(-12deg); opacity:0.06; font-weight:800; color:#0f172a; letter-spacing:8px; white-space:nowrap}
+    @media (max-width:900px){
+      .cols-3{grid-template-columns: 1fr}
+      .watermark span{font-size:72px}
+    }
+    .flex{display:flex; align-items:center; gap:8px}
+    .space-between{display:flex; justify-content:space-between; align-items:center}
+  </style>
+</head>
+<body>
+  <div class="watermark" aria-hidden><span>Rivaldy Saputra Mahabu</span></div>
+  <div class="container">
+    <header><h1>HSE Report Dashboard</h1></header>
+    <p>Aplikasi ini adalah demo. Silakan buka file index.html ini di browser.</p>
+  </div>
+</body>
+</html>
